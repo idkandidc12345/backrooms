@@ -39,7 +39,7 @@ canvas{display:block;outline:none;}
 #menu-topbar{
   position:relative;z-index:10;
   display:flex;align-items:center;justify-content:space-between;
-  padding:22px 48px 0;
+  padding:14px 48px 0;
 }
 .menu-logo{
   font-family:'Barlow Condensed',sans-serif;
@@ -56,49 +56,47 @@ canvas{display:block;outline:none;}
 #menu-hero{
   position:relative;z-index:10;
   flex:1;display:flex;align-items:flex-end;
-  padding:0 48px 0 60px;
+  padding:0 40px 0 52px;
 }
 
 .hero-left{
   flex:1;display:flex;flex-direction:column;justify-content:flex-end;
-  padding-bottom:68px;
+  padding-bottom:44px;
 }
 
 .hero-tag{
   font-family:'Barlow Condensed',sans-serif;
   font-size:10.5px;font-weight:600;letter-spacing:0.45em;text-transform:uppercase;
-  color:rgba(205,165,50,0.65);margin-bottom:14px;
+  color:rgba(205,165,50,0.65);margin-bottom:8px;
 }
 
 .hero-title{
   font-family:'Barlow Condensed',sans-serif;
-  font-size:clamp(72px,10vw,130px);font-weight:800;line-height:0.9;
-  letter-spacing:-0.01em;text-transform:uppercase;
+  font-size:clamp(40px,5.5vw,80px);font-weight:800;line-height:1;
+  letter-spacing:0.04em;text-transform:uppercase;white-space:nowrap;
   color:#e8d070;
-  text-shadow:
-    0 0 80px rgba(220,180,60,0.25),
-    0 0 200px rgba(200,160,40,0.12);
-  margin-bottom:8px;
+  text-shadow:0 0 80px rgba(220,180,60,0.25),0 0 200px rgba(200,160,40,0.12);
+  margin-bottom:6px;
 }
 
 .hero-sub{
   font-family:'Barlow Condensed',sans-serif;
-  font-size:clamp(18px,2.5vw,28px);font-weight:300;letter-spacing:0.25em;
-  color:rgba(200,170,60,0.55);text-transform:uppercase;margin-bottom:36px;
+  font-size:clamp(14px,1.8vw,22px);font-weight:300;letter-spacing:0.25em;
+  color:rgba(200,170,60,0.55);text-transform:uppercase;margin-bottom:20px;
 }
 
 .hero-desc{
-  font-size:13.5px;font-weight:300;line-height:1.75;
-  color:rgba(220,200,140,0.55);max-width:480px;margin-bottom:52px;
+  font-size:13px;font-weight:300;line-height:1.65;
+  color:rgba(220,200,140,0.5);max-width:440px;margin-bottom:28px;
   letter-spacing:0.02em;
 }
 
 /* ── MENU ITEMS (console-style vertical list) ── */
-#menu-list{display:flex;flex-direction:column;gap:4px;margin-bottom:14px;}
+#menu-list{display:flex;flex-direction:column;gap:2px;margin-bottom:12px;}
 
 .menu-item{
-  display:flex;align-items:center;gap:20px;
-  padding:14px 22px;cursor:pointer;
+  display:flex;align-items:center;gap:18px;
+  padding:10px 20px;cursor:pointer;
   border-left:3px solid transparent;
   transition:all 0.18s ease;position:relative;
   max-width:360px;
@@ -146,8 +144,8 @@ canvas{display:block;outline:none;}
 
 /* ── RIGHT PANEL: "game art" fake screenshot ── */
 .hero-right{
-  width:clamp(260px,32vw,420px);
-  padding-bottom:60px;display:flex;align-items:flex-end;
+  width:clamp(220px,28vw,380px);
+  padding-bottom:40px;display:flex;align-items:flex-end;
 }
 #menu-art{
   width:100%;aspect-ratio:16/10;
@@ -175,7 +173,7 @@ canvas{display:block;outline:none;}
 #menu-bottombar{
   position:relative;z-index:10;
   display:flex;align-items:center;justify-content:space-between;
-  padding:14px 48px 20px;
+  padding:10px 48px 14px;
   border-top:1px solid rgba(180,150,40,0.1);
 }
 .bottom-tag{font-size:10px;font-weight:300;letter-spacing:0.2em;color:rgba(180,150,40,0.3);text-transform:uppercase;}
@@ -351,7 +349,7 @@ canvas{display:block;outline:none;}
   <div id="menu-hero">
     <div class="hero-left">
       <div class="hero-tag">Found Footage · Level Zero</div>
-      <div class="hero-title">The<br>Back-<br>rooms</div>
+      <div class="hero-title">The Backrooms</div>
       <div class="hero-sub">No Exit. No Map. No End.</div>
       <div class="hero-desc">You noclipped out of reality. Now you wander infinite yellow hallways beneath a hum that never stops. Something else is here. It's already looking.</div>
 
